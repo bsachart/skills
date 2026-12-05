@@ -7,7 +7,7 @@ description: >-
 
 # Anti-AI Writing
 
-Cut every word that signals generic LLM output instead of direct human thought.
+Cut every word that signals generic LLM output instead of direct human thought. Use [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) as the canonical catalog of AI tells.
 
 ## 1. Patterns to Remove
 
